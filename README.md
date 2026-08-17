@@ -193,17 +193,6 @@ Procedural reporting uses explicit cursors for ongoing cases and evidence record
 
 PL/SQL routines handle duplicate IDs, missing records, invalid authentication and business-rule violations with meaningful application errors.
 
-## Demo Credentials
-
-These credentials are **fictional and intended only for local demonstration**:
-
-| Role | Username | Password |
-|---|---|---|
-| Admin | `admin@system.com` | `admin123` |
-| Officer | `rajeev@police.in` | `officer123` |
-
-For a production system, passwords should use a dedicated authentication layer and a salted password hashing/KDF strategy rather than a simple database hash.
-
 ## Screenshots
 
 ### Case ↔ Officer Join
