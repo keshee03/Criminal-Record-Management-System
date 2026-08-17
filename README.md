@@ -21,7 +21,6 @@ Problem: Criminal justice records involve highly interconnected entities such as
 Solution: Designed an Oracle relational database with normalized entities, referential constraints, PL/SQL business logic, role-based authentication and audit mechanisms to model these workflows.
 
 ## Key Features
-
 - **Relational case management** — criminals, cases, offences, victims, witnesses and evidence.
 - **Officer assignment** — many-to-many case/officer relationship through a junction table.
 - **Prison management** — tracks prison capacity and criminal-case assignments.
