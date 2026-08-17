@@ -1,12 +1,24 @@
 # Criminal Record Management System
 
-A **Oracle SQL / PL/SQL-based Criminal Record Management System** designed to centralize criminal profiles, offences, cases, evidence, witnesses, police-officer assignments and prison allocations while demonstrating core database engineering concepts.
+An **Oracle SQL / PL/SQL-based Criminal Record Management System** for managing criminal profiles, cases, offences, evidence, witnesses, police assignments, and prison allocations, with role-based authentication and audit logging.
 
 > **Academic portfolio project:** the sample identities and records are fictional and are included only for demonstration.
 
-## Why this project?
+## Project Highlights
 
-Criminal justice workflows involve highly related records: a criminal can have multiple offences and cases; cases can have officers, witnesses and evidence; sentenced individuals can be assigned to prisons. The project models these relationships in a normalized relational schema and uses PL/SQL to enforce business rules, provide reusable operations and maintain audit history.
+- Designed a relational schema with 11+ interconnected entities
+- Implemented many-to-many relationships using junction tables
+- Developed reusable PL/SQL procedures and functions
+- Implemented explicit cursors and exception handling
+- Built database triggers and audit logging
+- Added role-based authentication with SHA-256 hashing
+- Used constraints, indexes, views, joins, subqueries and aggregation for data integrity and reporting
+
+## Problem & Solution
+
+Problem: Criminal justice records involve highly interconnected entities such as criminals, cases, offences, officers, evidence, witnesses and prison assignments. Managing these relationships requires strong data integrity and controlled database operations.
+
+Solution: Designed an Oracle relational database with normalized entities, referential constraints, PL/SQL business logic, role-based authentication and audit mechanisms to model these workflows.
 
 ## Key Features
 
@@ -126,7 +138,7 @@ END;
 /
 ```
 
-### Authenticate a user
+### Demo Authentication 
 
 ```sql
 DECLARE
@@ -205,6 +217,15 @@ For a production system, passwords should use a dedicated authentication layer a
 
 ### Sentence Audit Trigger
 ![Sentence Audit](screenshots/sentence-audit-trigger.png)
+
+## Key Learning Outcomes
+- Translating real-world workflows into relational schemas
+- Designing primary/foreign-key relationships
+- Implementing business logic with PL/SQL
+- Managing database-side exceptions
+- Designing audit mechanisms using triggers
+- Writing analytical SQL for relational datasets
+- Structuring a database project for reproducibility
 
 ## Future Enhancements
 
