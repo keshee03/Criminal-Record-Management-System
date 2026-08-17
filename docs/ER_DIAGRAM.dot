@@ -1,0 +1,26 @@
+digraph ER {
+  graph [rankdir=LR, bgcolor="white", nodesep=0.35, ranksep=0.65, pad=0.2];
+  node [shape=box, style="rounded,filled", fillcolor="#f5f5f5", color="#444444", fontname="Arial", fontsize=10];
+  edge [color="#666666", fontname="Arial", fontsize=8];
+
+  Criminal; Police_Officer; Cases; Offence; Victims; Witnesses; Evidences; Prison;
+  Case_Assignments; Criminal_Prison_Assignment; Login_Users;
+  officer_deletion_log [label="officer_deletion_log"];
+  case_audit_log [label="case_audit_log"];
+  sentence_log [label="sentence_log"];
+
+  Criminal -> Cases [label="1 : N"];
+  Criminal -> Offence [label="1 : N"];
+  Offence -> Victims [label="1 : N"];
+  Cases -> Witnesses [label="1 : N"];
+  Cases -> Evidences [label="1 : N"];
+  Cases -> Case_Assignments [label="1 : N"];
+  Police_Officer -> Case_Assignments [label="1 : N"];
+  Criminal -> Criminal_Prison_Assignment [label="1 : N"];
+  Cases -> Criminal_Prison_Assignment [label="1 : N"];
+  Prison -> Criminal_Prison_Assignment [label="1 : N"];
+  Police_Officer -> Login_Users [label="email ↔ username", style=dashed];
+  Police_Officer -> officer_deletion_log [label="audit", style=dashed];
+  Cases -> case_audit_log [label="audit", style=dashed];
+  Cases -> sentence_log [label="audit", style=dashed];
+}

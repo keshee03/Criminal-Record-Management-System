@@ -1,0 +1,21 @@
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / temporary files
+*.log
+*.tmp
+
+# Local secrets
+.env
+.env.*
+
+# Generated / local database artifacts
+*.dmp
+*.bak
