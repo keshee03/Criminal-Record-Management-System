@@ -205,7 +205,7 @@ PL/SQL routines handle duplicate IDs, missing records, invalid authentication an
 ![Add Case Procedure](screenshots/add-case-procedure.png)
 
 ### Sentence Audit Trigger
-![Sentence Audit](screenshots/sentence-audit-trigger.png)
+![Sentence Audit](screenshots/sentence-audit-trigger.png) 
 
 ## Key Learning Outcomes
 - Translating real-world workflows into relational schemas
